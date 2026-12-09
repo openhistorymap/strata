@@ -1,5 +1,7 @@
 # Strata
 
+![Strata: a section drawing of an excavation beside its Harris matrix, with one contradiction marked in red](design/cover/strata-social-1280x640.png)
+
 **An archaeological excavation as one Relate graph file. Every find is connected to the layer it came from, the layers above and below it, its period and its site, and the checks show where the excavators' own records disagree.**
 
 `data/strata.rl` holds the full excavation record of Kenan Tepe, a mound on the Upper Tigris in south-eastern Turkey dug from 1998 to 2007, published openly on [Open Context](https://doi.org/10.6078/M7H41PBJ):
