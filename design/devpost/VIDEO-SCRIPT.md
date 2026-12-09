@@ -29,6 +29,21 @@
 
 Drop scene 4, and keep scene 7 to the terminal only (no drag and drop). That saves about 25 seconds.
 
+**A rendered 90-second cut exists:** [`strata-demo-90s.mp4`](strata-demo-90s.mp4) (1920×1080, 30 fps, H.264, about 10 MB). It is captioned, with no voice-over and a silent audio track, so you can upload it as is or record narration over it. Its scenes:
+
+| Time | Scene | What's real |
+|---|---|---|
+| 0:00 | Cover, slow zoom | — |
+| 0:09 | Kenan Tepe in the live viewer; Locus 1032 and its date bracket | live site, real clicks |
+| 0:23 | Issues → cycle → the loop of Loci 1063, 1064, 1077, 1061 | live site, real clicks |
+| 0:36 | Ask a model: question, tool calls, answer, a unit link | live site and real tool calls; **OpenRouter simulated, reply text written from the real results** |
+| 0:54 | The `propose_relation` MCP tool refusing 7044-above-7042, with the chain | real tool output, run on a copy of the store, shown as a terminal |
+| 1:05 | `strata convert scavo.sqlite` | real output, replayed as typing |
+| 1:12 | `scavo.strata.json` opened in the viewer from disk | live site, real file |
+| 1:22 | End card: openhistorymap.org/strata, github.com/openhistorymap/strata | — |
+
+Because the Ask scene is staged, either re-record it with a real sign-in (the scene is 18 seconds; swap it in any editor) or keep the caption honest in the Devpost text: "the model's reply in the video is staged; the tool calls are real."
+
 ## On-screen captions (optional)
 
 Use these if you'd rather not narrate, or for a muted autoplay:
